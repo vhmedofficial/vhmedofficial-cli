@@ -33,11 +33,11 @@ npx vhmedofficial
 │  Robotics:  ROS 2 Humble/Jazzy, A2Bot Fleet, Gazebo, SolidWorks  │
 │  AI / API:  Python, FastAPI, MCP SDK v2, Google Gemini, SQLite   │
 ├──────────────────────────────────────────────────────────────────┤
-│  [1] Portfolio  [https://vhmedofficial.github.io/](https://vhmedofficial.github.io/)                 │
-│  [2] GitHub     [https://github.com/vhmedofficial](https://github.com/vhmedofficial)                 │
-│  [3] LinkedIn   [https://linkedin.com/in/vhmedofficial1](https://linkedin.com/in/vhmedofficial1)           │
-│  [4] Resume     [https://vhmedofficial.github.io/CV.pdf](https://vhmedofficial.github.io/CV.pdf)           │
-│  [5] Email      ahmedmontasermohamed@graduate.utm.my             │
+│  [1] Portfolio   https://vhmedofficial.github.io/                │
+│  [2] GitHub      https://github.com/vhmedofficial                │
+│  [3] LinkedIn    https://linkedin.com/in/vhmedofficial1          │
+│  [4] Resume      https://vhmedofficial.github.io/CV.pdf          │
+│  [5] Email       ahmedmontasermohamed@graduate.utm.my            │
 ╰──────────────────────────────────────────────────────────────────╯
 ```
 
