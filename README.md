@@ -28,6 +28,3 @@ npx vhmedofficial
 <p align="center">
   <img src="./preview.svg" alt="npx vhmedofficial terminal preview" width="740" />
 </p>
-```
-
-Zero external dependencies — runs on Node.js 18+.
