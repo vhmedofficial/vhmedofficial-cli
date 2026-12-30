@@ -25,20 +25,9 @@ npx vhmedofficial
 
 ## Preview
 
-```text
-╭──────────────────────────────────────────────────────────────────╮
-│  AHMED MONTASER MOHAMED OSMAN  ● Junior EE @ A2TECH | EE @ UTM   │
-├──────────────────────────────────────────────────────────────────┤
-│  Hardware:  KiCad PCBs, ESP32-S3/C3, STM32, 24V AMR, OTDR FYP    │
-│  Robotics:  ROS 2 Humble/Jazzy, A2Bot Fleet, Gazebo, SolidWorks  │
-│  AI / API:  Python, FastAPI, MCP SDK v2, Google Gemini, SQLite   │
-├──────────────────────────────────────────────────────────────────┤
-│  [1] Portfolio   https://vhmedofficial.github.io/                │
-│  [2] GitHub      https://github.com/vhmedofficial                │
-│  [3] LinkedIn    https://linkedin.com/in/vhmedofficial1          │
-│  [4] Resume      https://vhmedofficial.github.io/CV.pdf          │
-│  [5] Email       ahmedmontasermohamed@graduate.utm.my            │
-╰──────────────────────────────────────────────────────────────────╯
+<p align="center">
+  <img src="./preview.svg" alt="npx vhmedofficial terminal preview" width="740" />
+</p>
 ```
 
 Zero external dependencies — runs on Node.js 18+.
