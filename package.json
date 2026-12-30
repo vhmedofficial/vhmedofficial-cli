@@ -3,9 +3,17 @@
   "version": "1.0.0",
   "description": "Interactive terminal business card for Ahmed Montaser — Electrical Engineering, Robotics & AI Integration.",
   "bin": {
-    "vhmedofficial": "./bin/cli.js"
+    "vhmedofficial": "bin/cli.js"
   },
-  "keywords": ["cli", "card", "robotics", "electrical-engineering", "ros2", "esp32", "mcp"],
+  "keywords": [
+    "cli",
+    "card",
+    "robotics",
+    "electrical-engineering",
+    "ros2",
+    "esp32",
+    "mcp"
+  ],
   "author": "Ahmed Montaser Mohamed Osman",
   "license": "MIT",
   "engines": {
