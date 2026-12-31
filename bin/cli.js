@@ -11,6 +11,11 @@ const C = {
   dim: '\x1b[2m'
 };
 
+const W = 66;
+const strip = (s) => s.replace(/\x1b\[[0-9;]*m/g, '');
+const row = (s) => `${C.cyan}│${C.reset}${s}${' '.repeat(Math.max(0, W - strip(s).length))}${C.cyan}│${C.reset}`;
+const line = (l, r) => `${C.cyan}${l}${'─'.repeat(W)}${r}${C.reset}`;
+
 const LINKS = {
   '1': { label: 'Live Portfolio', url: 'https://vhmedofficial.github.io/' },
   '2': { label: 'GitHub Profile', url: 'https://github.com/vhmedofficial' },
@@ -25,21 +30,23 @@ function openUrl(url) {
   exec(cmd);
 }
 
-console.log(`
-${C.cyan}╭──────────────────────────────────────────────────────────────────╮${C.reset}
-${C.cyan}│${C.reset}  ${C.bold}AHMED MONTASER MOHAMED OSMAN${C.reset}  ${C.green}● Junior EE @ A2TECH | EE @ UTM${C.reset}   ${C.cyan}│${C.reset}
-${C.cyan}├──────────────────────────────────────────────────────────────────┤${C.reset}
-${C.cyan}│${C.reset}  ${C.amber}Hardware:${C.reset}  KiCad PCBs, ESP32-S3/C3, STM32, 24V AMR, OTDR FYP  ${C.cyan}│${C.reset}
-${C.cyan}│${C.reset}  ${C.amber}Robotics:${C.reset}  ROS 2 Humble/Jazzy, A2Bot Fleet, Gazebo, SolidWorks ${C.cyan}│${C.reset}
-${C.cyan}│${C.reset}  ${C.amber}AI / API:${C.reset}  Python, FastAPI, MCP SDK v2, Google Gemini, SQLite  ${C.cyan}│${C.reset}
-${C.cyan}├──────────────────────────────────────────────────────────────────┤${C.reset}
-${C.cyan}│${C.reset}  ${C.green}[1]${C.reset} Portfolio  https://vhmedofficial.github.io/               ${C.cyan}│${C.reset}
-${C.cyan}│${C.reset}  ${C.green}[2]${C.reset} GitHub     https://github.com/vhmedofficial                ${C.cyan}│${C.reset}
-${C.cyan}│${C.reset}  ${C.green}[3]${C.reset} LinkedIn   https://linkedin.com/in/vhmedofficial1          ${C.cyan}│${C.reset}
-${C.cyan}│${C.reset}  ${C.green}[4]${C.reset} Resume     https://vhmedofficial.github.io/CV.pdf          ${C.cyan}│${C.reset}
-${C.cyan}│${C.reset}  ${C.green}[5]${C.reset} Email      ahmedmontasermohamed@graduate.utm.my            ${C.cyan}│${C.reset}
-${C.cyan}╰──────────────────────────────────────────────────────────────────╯${C.reset}
-`);
+console.log([
+  '',
+  line('╭', '╮'),
+  row(`  ${C.bold}AHMED MONTASER MOHAMED OSMAN${C.reset}  ${C.green}● Junior EE @ A2TECH | EE @ UTM${C.reset}`),
+  line('├', '┤'),
+  row(`  ${C.amber}Hardware:${C.reset}  KiCad PCBs, ESP32-S3/C3, STM32, 24V AMR, OTDR FYP`),
+  row(`  ${C.amber}Robotics:${C.reset}  ROS 2 Humble/Jazzy, A2Bot Fleet, Gazebo, SolidWorks`),
+  row(`  ${C.amber}AI / API:${C.reset}  Python, FastAPI, MCP SDK v2, Google Gemini, SQLite`),
+  line('├', '┤'),
+  row(`  ${C.green}[1]${C.reset} Portfolio  https://vhmedofficial.github.io/`),
+  row(`  ${C.green}[2]${C.reset} GitHub     https://github.com/vhmedofficial`),
+  row(`  ${C.green}[3]${C.reset} LinkedIn   https://linkedin.com/in/vhmedofficial1`),
+  row(`  ${C.green}[4]${C.reset} Resume     https://vhmedofficial.github.io/CV.pdf`),
+  row(`  ${C.green}[5]${C.reset} Email      ahmedmontasermohamed@graduate.utm.my`),
+  line('╰', '╯'),
+  ''
+].join('\n'));
 
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
 rl.question(`${C.dim}Press 1–5 to open a link (or Enter to exit): ${C.reset}`, (ans) => {
