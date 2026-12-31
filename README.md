@@ -26,5 +26,5 @@ npx vhmedofficial
 ## Preview
 
 <p align="center">
-  <img src="./preview.svg" alt="npx vhmedofficial terminal preview" width="740" />
+ <img src="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial-cli/main/preview.svg" alt="npx vhmedofficial terminal preview" width="740" />
 </p>
