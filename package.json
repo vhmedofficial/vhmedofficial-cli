@@ -1,6 +1,6 @@
 {
   "name": "vhmedofficial",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Interactive terminal business card for Ahmed Montaser — Electrical Engineering, Robotics & AI Integration.",
   "bin": {
     "vhmedofficial": "bin/cli.js"
